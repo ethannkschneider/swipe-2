@@ -7,15 +7,23 @@
 
 .word-claim__input {
   flex: 1;
-  min-width: 200px;
+  min-width: 160px;
   text-transform: uppercase;
   letter-spacing: 2px;
   font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.word-claim__input::placeholder {
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .word-claim__error {
   width: 100%;
   color: var(--accent);
-  font-size: 0.85rem;
-  margin-top: 4px;
+  font-size: 0.8rem;
+  min-height: 1.4em;
+  margin-top: 2px;
 }

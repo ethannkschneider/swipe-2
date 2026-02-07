@@ -135,6 +135,7 @@ export const claimWord = (state: GameState, playerId: string, word: string): Eng
       ...state,
       tilePool: newPool,
       claimedWords: [...state.claimedWords, claimedWord],
+      currentTurnPlayerId: playerId,
       log: [...state.log, { timestamp: Date.now(), message: `${playerName} claimed "${w}"` }],
     },
   };
@@ -188,6 +189,7 @@ export const stealWord = (
       ...state,
       tilePool: newPool,
       claimedWords: newClaimedWords,
+      currentTurnPlayerId: playerId,
       log: [
         ...state.log,
         { timestamp: Date.now(), message: `${stealer} stole "${targetWord.word}" from ${victim} → "${nw}"` },

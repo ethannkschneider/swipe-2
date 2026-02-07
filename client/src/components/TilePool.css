@@ -1,29 +1,46 @@
 .tile-pool {
   background: var(--surface);
   border-radius: var(--radius);
-  padding: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
 }
 
 .tile-pool__header {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .tile-pool__remaining {
   color: var(--text-muted);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
+}
+
+.tile-pool__remaining-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--surface-light);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tile-pool__remaining-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.3s ease;
 }
 
 .tile-pool__tiles {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 44px);
   gap: 6px;
-  min-height: 50px;
+  min-height: 56px;
 }
 
 .tile-pool__empty {
   color: var(--text-muted);
   font-style: italic;
+  grid-column: 1 / -1;
 }

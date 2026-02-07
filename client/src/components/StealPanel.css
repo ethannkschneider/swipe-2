@@ -3,6 +3,7 @@
   border: 2px solid var(--warning);
   border-radius: var(--radius);
   padding: 16px;
+  box-shadow: var(--shadow);
 }
 
 .steal-panel__header {
@@ -10,6 +11,7 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 12px;
+  font-size: 0.9rem;
 }
 
 .steal-panel__form {
@@ -22,10 +24,12 @@
   text-transform: uppercase;
   letter-spacing: 2px;
   font-weight: 600;
+  font-size: 0.85rem;
 }
 
 .steal-panel__error {
   color: var(--accent);
-  font-size: 0.85rem;
-  margin-top: 8px;
+  font-size: 0.8rem;
+  min-height: 1.4em;
+  margin-top: 6px;
 }

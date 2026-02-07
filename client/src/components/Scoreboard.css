@@ -2,10 +2,11 @@
   background: var(--surface);
   border-radius: var(--radius);
   padding: 16px;
+  box-shadow: var(--shadow);
 }
 
 .scoreboard__title {
-  font-size: 1rem;
+  font-size: 0.85rem;
   margin-bottom: 10px;
   color: var(--text-muted);
   text-transform: uppercase;
@@ -22,12 +23,14 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 10px;
-  border-radius: 4px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background 0.15s;
 }
 
 .scoreboard__player--active {
   background: var(--surface-light);
+  border-left: 3px solid var(--accent);
 }
 
 .scoreboard__name {

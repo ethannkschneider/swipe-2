@@ -9,31 +9,33 @@
 }
 
 .lobby__title {
-  font-size: 3rem;
-  letter-spacing: 8px;
+  font-size: 3.5rem;
+  letter-spacing: 10px;
   text-transform: uppercase;
   color: var(--accent);
+  font-weight: 800;
 }
 
 .lobby__subtitle {
   color: var(--text-muted);
-  margin-bottom: 20px;
+  margin-bottom: 24px;
+  font-size: 1.05rem;
 }
 
 .lobby__error {
   color: var(--accent);
-  background: rgba(233, 69, 96, 0.1);
+  background: rgba(224, 122, 95, 0.1);
   padding: 10px 20px;
   border-radius: var(--radius);
 }
 
 .lobby__choices {
   display: flex;
-  gap: 12px;
+  gap: 16px;
 }
 
 .lobby__btn {
-  padding: 16px 32px;
+  padding: 18px 36px;
   font-size: 1.1rem;
 }
 
@@ -46,7 +48,7 @@
 }
 
 .lobby__room-code {
-  width: 100px;
+  width: 110px;
   text-align: center;
   text-transform: uppercase;
   letter-spacing: 4px;

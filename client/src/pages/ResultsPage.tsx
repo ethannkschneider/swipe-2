@@ -9,15 +9,10 @@ type Props = {
 };
 
 const ResultsPage = ({ gameState, playerId, onLeaveRoom }: Props) => {
-  const tilesForScoring = gameState.tilePool.map(t => ({
-    ...t,
-    letter: t.letter ?? '',
-  }));
-
   const results = gameState.players
     .map(p => ({
       ...p,
-      score: scorePlayer(p.id, gameState.claimedWords, tilesForScoring),
+      score: scorePlayer(p.id, gameState.claimedWords),
       words: gameState.claimedWords.filter(w => w.ownerId === p.id),
     }))
     .sort((a, b) => b.score - a.score);

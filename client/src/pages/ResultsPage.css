@@ -36,6 +36,7 @@
   background: var(--surface);
   border-radius: var(--radius);
   padding: 16px;
+  box-shadow: var(--shadow);
 }
 
 .results__player-header {
@@ -69,7 +70,7 @@
 .results__word {
   background: var(--surface-light);
   padding: 4px 10px;
-  border-radius: 4px;
+  border-radius: 6px;
   font-size: 0.9rem;
   letter-spacing: 1px;
 }

@@ -88,6 +88,31 @@
   gap: 12px;
 }
 
+.game-page__turn-banner {
+  background: var(--accent);
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  animation: pulse-banner 1.5s ease-in-out infinite;
+  box-shadow: 0 2px 12px rgba(224, 122, 95, 0.3);
+}
+
+@keyframes pulse-banner {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.game-page__error {
+  color: var(--accent);
+  font-size: 0.85rem;
+  min-height: 1.4em;
+  margin-bottom: 8px;
+}
+
 @media (max-width: 800px) {
   .game-page__layout {
     grid-template-columns: 1fr;

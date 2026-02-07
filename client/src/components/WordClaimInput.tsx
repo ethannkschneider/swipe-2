@@ -25,7 +25,7 @@ const WordClaimInput = ({ onClaim, disabled, error }: Props) => {
         type="text"
         value={word}
         onChange={e => setWord(e.target.value.toUpperCase())}
-        placeholder="Type a word to claim..."
+        placeholder="Claim a word..."
         disabled={disabled}
         className="word-claim__input"
         autoComplete="off"
@@ -33,7 +33,7 @@ const WordClaimInput = ({ onClaim, disabled, error }: Props) => {
       <button type="submit" className="btn-primary" disabled={disabled || word.trim().length < 4}>
         Claim
       </button>
-      {error && <p className="word-claim__error">{error}</p>}
+      <p className="word-claim__error">{error ?? '\u00A0'}</p>
     </form>
   );
 };

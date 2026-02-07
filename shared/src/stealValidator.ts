@@ -44,11 +44,6 @@ const isBlockedAffix = (oldWord: string, newWord: string): boolean => {
   return false;
 };
 
-// Check if old word appears as contiguous substring in new word
-const isContiguousSubstring = (oldWord: string, newWord: string): boolean => {
-  return newWord.toUpperCase().includes(oldWord.toUpperCase());
-};
-
 export type StealResult =
   | { valid: true; requiredFaceUpLetters: Map<string, number> }
   | { valid: false; reason: string };
@@ -99,11 +94,7 @@ export const validateSteal = (
     return { valid: false, reason: 'Not enough face-up tiles to complete this word' };
   }
 
-  // Root-change checks
-  if (isContiguousSubstring(oldWord, nw)) {
-    return { valid: false, reason: 'Must rearrange letters — cannot just extend the word' };
-  }
-
+  // Root-change check: reject trivial prefix/suffix additions
   if (isBlockedAffix(oldWord, nw)) {
     return { valid: false, reason: 'Cannot steal by just adding a common prefix/suffix' };
   }

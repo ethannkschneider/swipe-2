@@ -1,17 +1,18 @@
 :root {
-  --bg: #1a1a2e;
-  --surface: #16213e;
-  --surface-light: #1f3460;
-  --accent: #e94560;
-  --accent-hover: #ff6b81;
-  --text: #eee;
-  --text-muted: #999;
-  --tile-bg: #f5deb3;
-  --tile-text: #222;
-  --tile-facedown: #5c6b7a;
-  --success: #4ecca3;
-  --warning: #ffc107;
-  --radius: 8px;
+  --bg: #faf5f0;
+  --surface: #ffffff;
+  --surface-light: #f0e8e0;
+  --accent: #e07a5f;
+  --accent-hover: #c96a52;
+  --text: #3d405b;
+  --text-muted: #8d8da0;
+  --tile-bg: #f2cc8f;
+  --tile-text: #3d405b;
+  --tile-facedown: #c4b5a4;
+  --success: #81b29a;
+  --warning: #f2cc8f;
+  --radius: 10px;
+  --shadow: 0 2px 8px rgba(61, 64, 91, 0.08);
 }
 
 * {
@@ -38,9 +39,10 @@ button {
   border: none;
   border-radius: var(--radius);
   padding: 10px 20px;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  transition: background 0.15s, transform 0.1s;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+  box-shadow: var(--shadow);
 }
 
 button:active {
@@ -56,15 +58,17 @@ input {
   border: 2px solid var(--surface-light);
   border-radius: var(--radius);
   padding: 10px 14px;
-  font-size: 1rem;
+  font-size: 0.95rem;
   background: var(--surface);
   color: var(--text);
   outline: none;
-  transition: border-color 0.15s;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  box-shadow: var(--shadow);
 }
 
 input:focus {
   border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(224, 122, 95, 0.15);
 }
 
 .btn-primary {
@@ -82,5 +86,5 @@ input:focus {
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: #2a4a7f;
+  background: #e0d5cb;
 }

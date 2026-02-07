@@ -1,19 +1,18 @@
-import type { Player, ClaimedWord, Tile } from '@swipe/shared';
+import type { Player, ClaimedWord } from '@swipe/shared';
 import { scorePlayer } from '@swipe/shared';
 import './Scoreboard.css';
 
 type Props = {
   players: Player[];
   words: ClaimedWord[];
-  tiles: Tile[];
   currentTurnPlayerId: string | null;
 };
 
-const Scoreboard = ({ players, words, tiles, currentTurnPlayerId }: Props) => {
+const Scoreboard = ({ players, words, currentTurnPlayerId }: Props) => {
   const scores = players
     .map(p => ({
       ...p,
-      score: scorePlayer(p.id, words, tiles),
+      score: scorePlayer(p.id, words),
       wordCount: words.filter(w => w.ownerId === p.id).length,
     }))
     .sort((a, b) => b.score - a.score);

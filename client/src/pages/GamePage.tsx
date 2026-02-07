@@ -138,7 +138,6 @@ const GamePage = () => {
                 playerName={player.name}
                 playerId={player.id}
                 words={state.claimedWords}
-                tiles={state.tilePool}
                 isCurrentPlayer={player.id === LOCAL_PLAYER_ID}
                 onStartSteal={handleStartSteal}
                 canSteal={state.phase === 'playing'}
@@ -151,7 +150,6 @@ const GamePage = () => {
           <Scoreboard
             players={state.players}
             words={state.claimedWords}
-            tiles={state.tilePool}
             currentTurnPlayerId={state.currentTurnPlayerId}
           />
           <GameLog entries={state.log} />

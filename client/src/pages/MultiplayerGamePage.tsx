@@ -37,16 +37,9 @@ const MultiplayerGamePage = ({
   const remainingCount = gameState.tilePool.filter((t: ClientTile) => t.state === 'pool').length;
   const isMyTurn = gameState.currentTurnPlayerId === playerId;
 
-  // For TilePool, cast ClientTile[] to work with the component
-  // Face-up tiles always have letters visible
   const tilesForPool = gameState.tilePool.map(t => ({
     ...t,
     letter: t.letter ?? '?',
-  }));
-
-  const tilesForScoring = gameState.tilePool.map(t => ({
-    ...t,
-    letter: t.letter ?? '',
   }));
 
   const handleClaim = useCallback((word: string) => {
@@ -100,7 +93,11 @@ const MultiplayerGamePage = ({
         </div>
       </header>
 
-      {error && <p style={{ color: 'var(--accent)', marginBottom: '12px' }}>{error}</p>}
+      {isMyTurn && (
+        <div className="game-page__turn-banner">Your turn to flip!</div>
+      )}
+
+      {error && <p className="game-page__error">{error}</p>}
 
       <div className="game-page__layout">
         <main className="game-page__main">
@@ -136,7 +133,6 @@ const MultiplayerGamePage = ({
                 playerName={`${player.name}${!player.connected ? ' (disconnected)' : ''}${player.id === playerId ? ' (you)' : ''}`}
                 playerId={player.id}
                 words={gameState.claimedWords}
-                tiles={tilesForScoring}
                 isCurrentPlayer={player.id === playerId}
                 onStartSteal={(wordId, word) => setStealTarget({ wordId, word })}
                 canSteal={gameState.phase === 'playing'}
@@ -149,7 +145,6 @@ const MultiplayerGamePage = ({
           <Scoreboard
             players={gameState.players}
             words={gameState.claimedWords}
-            tiles={tilesForScoring}
             currentTurnPlayerId={gameState.currentTurnPlayerId}
           />
           <GameLog entries={gameState.log} />
