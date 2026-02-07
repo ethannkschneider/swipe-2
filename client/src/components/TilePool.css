@@ -1,0 +1,29 @@
+.tile-pool {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.tile-pool__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.tile-pool__remaining {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.tile-pool__tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 50px;
+}
+
+.tile-pool__empty {
+  color: var(--text-muted);
+  font-style: italic;
+}

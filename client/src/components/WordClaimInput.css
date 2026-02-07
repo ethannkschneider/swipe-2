@@ -1,0 +1,21 @@
+.word-claim {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.word-claim__input {
+  flex: 1;
+  min-width: 200px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.word-claim__error {
+  width: 100%;
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}

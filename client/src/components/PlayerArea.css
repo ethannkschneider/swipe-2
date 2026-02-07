@@ -1,0 +1,64 @@
+.player-area {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  border: 2px solid transparent;
+}
+
+.player-area--current {
+  border-color: var(--accent);
+}
+
+.player-area__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.player-area__name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.player-area__score {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.player-area__words {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.player-area__empty {
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.player-area__word {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--surface-light);
+  border-radius: 4px;
+}
+
+.player-area__word-text {
+  font-weight: 600;
+  letter-spacing: 2px;
+  flex: 1;
+}
+
+.player-area__word-score {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.player-area__steal-btn {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+}

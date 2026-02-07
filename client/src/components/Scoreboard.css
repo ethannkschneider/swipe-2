@@ -1,0 +1,48 @@
+.scoreboard {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.scoreboard__title {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.scoreboard__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scoreboard__player {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.scoreboard__player--active {
+  background: var(--surface-light);
+}
+
+.scoreboard__name {
+  flex: 1;
+  font-weight: 600;
+}
+
+.scoreboard__words {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.scoreboard__score {
+  font-weight: 700;
+  color: var(--success);
+  min-width: 40px;
+  text-align: right;
+}

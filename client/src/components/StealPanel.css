@@ -1,0 +1,31 @@
+.steal-panel {
+  background: var(--surface);
+  border: 2px solid var(--warning);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.steal-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.steal-panel__form {
+  display: flex;
+  gap: 8px;
+}
+
+.steal-panel__input {
+  flex: 1;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.steal-panel__error {
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
